@@ -1,0 +1,6 @@
+{
+  "name": "Lip Sync Face Animator",
+  "description": "An interactive, real-time human face lip-sync animator featuring customizable avatars, audio visualizer analysis, text-to-speech, microphone recording, and high-quality canvas video exporter.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
